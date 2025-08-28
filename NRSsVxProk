@@ -1,0 +1,37 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Calculate the sum of all numbers in the list
+total_sum = sum(random_list)
+print("Total sum:", total_sum)
+
+# Find the maximum and minimum numbers in the list
+max_num = max(random_list)
+min_num = min(random_list)
+print("Max number:", max_num)
+print("Min number:", min_num)
+
+# Check if the list contains a specific number
+specific_num = random.randint(1, 100)
+if specific_num in random_list:
+    print(f"The list contains {specific_num}")
+else:
+    print(f"The list does not contain {specific_num}")
+
+# Generate a random number
+random_num = random.randint(1, 100)
+
+# Check if the random number is greater than the average of the list
+average = total_sum / len(random_list)
+if random_num > average:
+    print(f"{random_num} is greater than the average ({average})")
+else:
+    print(f"{random_num} is not greater than the average ({average})")
